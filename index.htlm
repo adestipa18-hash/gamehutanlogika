@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>HUTAN LOGIKA — Petualangan Seru Belajar Berpikir Komputasional</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka & Nunito for playful, child-friendly readability -->
+…
+    window.onload = function () {
+      loadProgress();
+      createFireflies();
+      renderCurrentScreen();
+    };
+  </script>
+</body>
+</html>
